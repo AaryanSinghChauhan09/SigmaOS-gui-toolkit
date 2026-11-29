@@ -1,0 +1,30 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-gui-toolkit"
+kind = "cli_tool"
+version = "1.0.0"
+format = "source"
+id = "sigmaos-gui-toolkit"
+license = "GPL-3.0-or-later"
+description = "GUI toolkit detector — GTK/Qt/SDL/GLFW via pkg-config."
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["gui_toolkit_info"]
+depends_on = []
+
+[maturity]
+status = "Stable"
+test_evidence = "bash -n clean; subcommands verified"
+next_milestone = "integration with component lifecycle"
+
+[capabilities]
+contract_version = "1.0.0"
+principles = ["DRY", "KISS", "SOLID"]
