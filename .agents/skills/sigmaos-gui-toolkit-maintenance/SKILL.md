@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gui-toolkit-maintenance
-description: Maintain SigmaOS-gui-toolkit (sigmaos): GUI toolkit detector — GTK/Qt/SDL/GLFW via pkg-config.
+description: "Maintain SigmaOS-gui-toolkit (sigmaos): GUI toolkit detector — GTK/Qt/SDL/GLFW via pkg-config."
 ---
 
 # SigmaOS-gui-toolkit Maintenance & Parity Skill
