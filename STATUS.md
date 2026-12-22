@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  gui_toolkit_info
+- Provides:  `gui_toolkit_info`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
