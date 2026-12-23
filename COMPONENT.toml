@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-gui-toolkit"
+name = "SigmaOS-gui-toolkit"
 kind = "cli_tool"
 version = "0.1.0"
 format = "source"
